@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1032701722192",
+    "project_id": "furnihome-f9aec",
+    "storage_bucket": "furnihome-f9aec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1032701722192:android:029713f8af355b0c289b55",
+        "android_client_info": {
+          "package_name": "com.example.furni_home"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnWPtlzdkxcFz0Kb5QB01rAaBkC7yQcQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
